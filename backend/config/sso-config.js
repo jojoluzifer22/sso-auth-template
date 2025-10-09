@@ -8,7 +8,9 @@ const SSP_CONFIG = {
     CLIENT_SECRET: process.env.SSO_CLIENT_SECRET,
     REDIRECT_URI: process.env.SSO_REDIRECT_URI, // ควร match กับที่ SSO Provider ลงทะเบียนไว้
     LOGOUT_URI: process.env.SSO_LOGOUT_URI,     // ควร match กับที่ SSO Provider ลงทะเบียนไว้
-    LOGIN_BASE_URL : process.env.SSONEXT_LOGIN_BASE_URL
+    LOGIN_BASE_URL : process.env.SSONEXT_LOGIN_BASE_URL,
+    LOGOUT_ENDPOINT: process.env.SSONEXT_LOGOUT_ENDPOINT,
+    LOGOUT_REDIRECT_URI: process.env.SSO_POST_LOGOUT_REDIRECT_URI,
 };
 
 module.exports = SSP_CONFIG;

@@ -77,4 +77,3 @@ https.createServer(options, app).listen(PORT, () => {
     console.log(`HTTPS Server running at https://localhost:${PORT}`); // แก้ไข URL ให้เป็น HTTPS
 });
 
-.
